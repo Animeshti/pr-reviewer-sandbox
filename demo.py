@@ -15,3 +15,15 @@ def average(numbers):
 def add_item(item, items=[]):
     items.append(item)
     return items
+
+
+def read_config(path):
+    f = open(path)
+    data = f.read()
+    return eval(data)
+
+
+def find_user_by_id(users, user_id):
+    for i in range(len(users)):
+        if users[i]["id"] == user_id:
+            return users[i]
